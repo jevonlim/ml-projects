@@ -58,4 +58,3 @@ Model results:
 - [x] Train/test split and pipeline (impute, scale, encode, Ridge)
 - [x] Compare StandardScaler vs RobustScaler with 5-fold CV RMSE
 - [x] Tune alpha with GridSearchCV
-- [ ] Leakage demo (SelectKBest inside vs outside a Pipeline)
