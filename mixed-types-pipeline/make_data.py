@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(7)
-n = 10000
+n = 200
 
 df = pd.DataFrame({
     "customer_id": np.arange(1000, 1000 + n),                      # useless ID
@@ -30,3 +30,4 @@ for col in ["age", "income", "city"]:
     df.loc[holes, col] = np.nan
 
 df.to_csv("mixed_types.csv", index=False)
+
